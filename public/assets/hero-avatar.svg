@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a0a2e"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="200" fill="url(#bg)"/>
+  <!-- Head -->
+  <circle cx="200" cy="145" r="65" fill="#e8d5c4"/>
+  <!-- Hair -->
+  <ellipse cx="200" cy="110" rx="68" ry="45" fill="#2d1b69"/>
+  <path d="M132 120 Q140 80 200 75 Q260 80 268 120 Q265 105 200 95 Q135 105 132 120Z" fill="#1a0f40"/>
+  <!-- Eyes -->
+  <ellipse cx="178" cy="148" rx="8" ry="9" fill="white"/>
+  <ellipse cx="222" cy="148" rx="8" ry="9" fill="white"/>
+  <circle cx="180" cy="149" r="5" fill="#1a1a2e"/>
+  <circle cx="224" cy="149" r="5" fill="#1a1a2e"/>
+  <circle cx="181" cy="147" r="2" fill="white"/>
+  <circle cx="225" cy="147" r="2" fill="white"/>
+  <!-- Eyebrows -->
+  <path d="M165 132 Q178 126 192 132" stroke="#1a0f40" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M208 132 Q222 126 235 132" stroke="#1a0f40" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M197 155 Q200 168 203 155" stroke="#d4b8a0" stroke-width="2" fill="none"/>
+  <!-- Smile -->
+  <path d="M183 172 Q200 188 217 172" stroke="#c9816b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Glasses -->
+  <rect x="159" y="137" width="38" height="28" rx="6" stroke="url(#accent)" stroke-width="2.5" fill="none"/>
+  <rect x="203" y="137" width="38" height="28" rx="6" stroke="url(#accent)" stroke-width="2.5" fill="none"/>
+  <line x1="197" y1="150" x2="203" y2="150" stroke="url(#accent)" stroke-width="2"/>
+  <!-- Body / Shirt -->
+  <path d="M140 210 Q140 200 160 200 L240 200 Q260 200 260 210 L275 310 Q280 340 200 340 Q120 340 125 310 Z" fill="url(#accent)"/>
+  <!-- Laptop -->
+  <rect x="155" y="250" width="90" height="60" rx="6" fill="#0f0f2a" stroke="#00d4ff" stroke-width="1.5"/>
+  <rect x="162" y="257" width="76" height="40" rx="3" fill="#1a1a3a"/>
+  <!-- Code on screen -->
+  <line x1="168" y1="265" x2="195" y2="265" stroke="#00d4ff" stroke-width="2" opacity="0.8"/>
+  <line x1="168" y1="272" x2="210" y2="272" stroke="#7c3aed" stroke-width="2" opacity="0.6"/>
+  <line x1="175" y1="279" x2="200" y2="279" stroke="#10b981" stroke-width="2" opacity="0.7"/>
+  <line x1="175" y1="286" x2="220" y2="286" stroke="#ec4899" stroke-width="2" opacity="0.5"/>
+  <!-- Keyboard base -->
+  <path d="M145 310 L255 310 L265 318 Q265 322 260 322 L140 322 Q135 322 135 318 Z" fill="#1a1a3a" stroke="#00d4ff" stroke-width="0.5"/>
+  <!-- Floating elements -->
+  <circle cx="320" cy="100" r="4" fill="#00d4ff" opacity="0.6"/>
+  <circle cx="80" cy="280" r="3" fill="#7c3aed" opacity="0.5"/>
+  <circle cx="340" cy="250" r="5" fill="#ec4899" opacity="0.4"/>
+  <text x="310" y="150" font-family="monospace" font-size="14" fill="#00d4ff" opacity="0.6">&lt;/&gt;</text>
+  <text x="60" y="130" font-family="monospace" font-size="12" fill="#7c3aed" opacity="0.5">{...}</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="500" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0f2a"/>
+      <stop offset="100%" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" rx="20" fill="url(#bg)"/>
+  <!-- Desk -->
+  <rect x="40" y="380" width="420" height="12" rx="6" fill="#1a1a3a"/>
+  <!-- Monitor -->
+  <rect x="120" y="150" width="260" height="170" rx="10" fill="#0a0a1a" stroke="#2a2a4a" stroke-width="2"/>
+  <rect x="130" y="160" width="240" height="145" rx="5" fill="#111128"/>
+  <!-- Code lines on monitor -->
+  <line x1="145" y1="180" x2="220" y2="180" stroke="#00d4ff" stroke-width="2.5" opacity="0.8"/>
+  <line x1="145" y1="195" x2="260" y2="195" stroke="#7c3aed" stroke-width="2.5" opacity="0.6"/>
+  <line x1="160" y1="210" x2="230" y2="210" stroke="#10b981" stroke-width="2.5" opacity="0.7"/>
+  <line x1="160" y1="225" x2="280" y2="225" stroke="#ec4899" stroke-width="2.5" opacity="0.5"/>
+  <line x1="145" y1="240" x2="200" y2="240" stroke="#f59e0b" stroke-width="2.5" opacity="0.6"/>
+  <line x1="160" y1="255" x2="250" y2="255" stroke="#00d4ff" stroke-width="2.5" opacity="0.4"/>
+  <line x1="145" y1="270" x2="190" y2="270" stroke="#7c3aed" stroke-width="2.5" opacity="0.7"/>
+  <line x1="145" y1="285" x2="210" y2="285" stroke="#10b981" stroke-width="2.5" opacity="0.5"/>
+  <!-- Monitor stand -->
+  <rect x="230" y="320" width="40" height="40" fill="#1a1a3a"/>
+  <rect x="200" y="355" width="100" height="8" rx="4" fill="#2a2a4a"/>
+  <!-- Keyboard -->
+  <rect x="150" y="395" width="200" height="50" rx="8" fill="#1a1a3a" stroke="#2a2a4a" stroke-width="1"/>
+  <!-- Keys -->
+  <rect x="165" y="405" width="25" height="12" rx="2" fill="#2a2a4a"/><rect x="195" y="405" width="25" height="12" rx="2" fill="#2a2a4a"/>
+  <rect x="225" y="405" width="25" height="12" rx="2" fill="#00d4ff" opacity="0.3"/><rect x="255" y="405" width="25" height="12" rx="2" fill="#2a2a4a"/>
+  <rect x="285" y="405" width="25" height="12" rx="2" fill="#2a2a4a"/><rect x="175" y="425" width="25" height="12" rx="2" fill="#2a2a4a"/>
+  <rect x="205" y="425" width="80" height="12" rx="2" fill="#2a2a4a"/><rect x="290" y="425" width="25" height="12" rx="2" fill="#2a2a4a"/>
+  <!-- Mouse -->
+  <ellipse cx="400" cy="415" rx="18" ry="25" fill="#1a1a3a" stroke="#2a2a4a" stroke-width="1"/>
+  <!-- Coffee cup -->
+  <rect x="55" y="350" width="40" height="35" rx="5" fill="#2a2a4a"/>
+  <path d="M95 360 Q110 360 110 375 Q110 385 95 385" stroke="#2a2a4a" stroke-width="3" fill="none"/>
+  <path d="M62 348 Q65 335 68 348" stroke="#64748b" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M72 345 Q75 330 78 345" stroke="#64748b" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <!-- Plant -->
+  <rect x="420" y="345" width="30" height="38" rx="5" fill="#2a2a4a"/>
+  <circle cx="435" cy="335" r="18" fill="#10b981" opacity="0.6"/>
+  <circle cx="425" cy="325" r="12" fill="#10b981" opacity="0.4"/>
+  <circle cx="445" cy="328" r="10" fill="#10b981" opacity="0.5"/>
+  <!-- Floating icons -->
+  <circle cx="60" cy="100" r="25" fill="rgba(0,212,255,0.1)" stroke="#00d4ff" stroke-width="1"/>
+  <text x="48" y="107" font-family="monospace" font-size="18" fill="#00d4ff">JS</text>
+  <circle cx="440" cy="80" r="22" fill="rgba(124,58,237,0.1)" stroke="#7c3aed" stroke-width="1"/>
+  <text x="427" y="86" font-family="monospace" font-size="14" fill="#7c3aed">{ }</text>
+  <circle cx="80" cy="250" r="20" fill="rgba(236,72,153,0.1)" stroke="#ec4899" stroke-width="1"/>
+  <text x="68" y="256" font-family="monospace" font-size="14" fill="#ec4899">DB</text>
+  <circle cx="420" cy="200" r="18" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="1"/>
+  <text x="410" y="205" font-family="monospace" font-size="12" fill="#10b981">API</text>
+  <!-- Decorative dots -->
+  <circle cx="100" cy="500" r="3" fill="#00d4ff" opacity="0.3"/>
+  <circle cx="400" cy="520" r="4" fill="#7c3aed" opacity="0.3"/>
+  <circle cx="300" cy="80" r="3" fill="#ec4899" opacity="0.4"/>
+</svg>
